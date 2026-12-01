@@ -5,35 +5,35 @@
 </div>
 
 
-## 👩‍💻 About Me
+##  About Me
 
-- 🎓 Currently pursuing a B.Sc. in Computer Science & Engineering at MIST.
-- 🧩 Interested in problem-solving, software development, and cybersecurity.
-- 🤖 Exploring Robotics, Machine Learning, and Cybersecurity.
-- 🚀 Aspiring Full-Stack Developer with an interest in building practical solutions.
+-  Currently pursuing a B.Sc. in Computer Science & Engineering at MIST.
+-  Interested in problem-solving, software development, and cybersecurity.
+-  Exploring Robotics, Machine Learning, and Cybersecurity.
+-  Aspiring Full-Stack Developer with an interest in building practical solutions.
 
-## 📬 Contact Information
+##  Contact Information
 
-- 📍 Dhaka, Bangladesh
-- 📧 Email: lubainasakhawat@gmail.com
+-  Dhaka, Bangladesh
+-  Email: lubainasakhawat@gmail.com
 
-## 🚀 Recently Worked On
+##  Recently Worked On
 
-- 📚 **MentorLagbe:** A full-stack tutoring platform connecting students with tutors.
-- 🗄️ **Database Management System:** Developed a database management application using SQL Developer and PHP.
-- 🚗 **GuardianDrive:** A microcontroller-based driver safety system featuring drowsiness detection, driver alerts, and automatic parking.
-- 🎮 **Dungeon of DS:** A Java-based educational game designed to make learning data structures interactive.
+-  **MentorLagbe:** A full-stack tutoring platform connecting students with tutors.
+-  **Database Management System:** Developed a database management application using SQL Developer and PHP.
+-  **GuardianDrive:** A microcontroller-based driver safety system featuring drowsiness detection, driver alerts, and automatic parking.
+-  **Dungeon of DS:** A Java-based educational game designed to make learning data structures interactive.
 
-## 📖 Currently Learning & Exploring
+##  Currently Learning & Exploring
 
-- 🧠 **Machine Learning:** Following Andrew Ng's Machine Learning Specialization on Coursera.
-- 🔐 **Cybersecurity:** Practising hands-on security challenges through TryHackMe and exploring SOC operations.
-- 💻 **Web Development:** Improving full-stack development skills with React.js, Next.js, and Node.js.
-- 🧩 **Problem Solving:** Regularly practising competitive programming.
+-  **Machine Learning:** Following Andrew Ng's Machine Learning Specialization on Coursera.
+-  **Cybersecurity:** Practising hands-on security challenges through TryHackMe and exploring SOC operations.
+-  **Web Development:** Improving full-stack development skills with React.js, Next.js, and Node.js.
+-  **Problem Solving:** Regularly practising competitive programming.
 
 <br>
 
-## 🛠️ Skills
+##  Skills
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=js,python,html,css,mysql,c" alt="skills" />
@@ -41,7 +41,7 @@
 
 <br>
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/lubaina-sakhawat-721842308/" target="_blank">
@@ -57,7 +57,7 @@
 
 <br>
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Miss-tea&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Lubaina's GitHub stats"/>
