@@ -7,24 +7,29 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Currently studying **BSC in CSE**
-- 🧩 Mostly interested in **problem solving**
-- 🤖 Strong interest in **Robotics** and **Cybersecurity**
-- 🚀 Aspiring **Full-Stack Developer**
+- 🎓 Currently pursuing a B.Sc. in Computer Science & Engineering at MIST.
+- 🧩 Interested in problem-solving, software development, and cybersecurity.
+- 🤖 Exploring Robotics, Machine Learning, and Cybersecurity.
+- 🚀 Aspiring Full-Stack Developer with an interest in building practical solutions.
 
-<br>
+## 📬 Contact Information
 
-## 📫 Contact Information
-
-- 📍 Current Location: Dhaka, Bangladesh
+- 📍 Dhaka, Bangladesh
 - 📧 Email: lubainasakhawat@gmail.com
-  
-<br> 
 
-## 🔭 Currently Working On
+## 🚀 Recently Worked On
 
-- 🗄️ Building a **Database Management App** using SQL Developer & PHP
-- 🚗 Developing a **microcontroller-based drowsiness detection system** for drivers
+- 📚 **MentorLagbe:** A full-stack tutoring platform connecting students with tutors.
+- 🗄️ **Database Management System:** Developed a database management application using SQL Developer and PHP.
+- 🚗 **GuardianDrive:** A microcontroller-based driver safety system featuring drowsiness detection, driver alerts, and automatic parking.
+- 🎮 **Dungeon of DS:** A Java-based educational game designed to make learning data structures interactive.
+
+## 📖 Currently Learning & Exploring
+
+- 🧠 **Machine Learning:** Following Andrew Ng's Machine Learning Specialization on Coursera.
+- 🔐 **Cybersecurity:** Practising hands-on security challenges through TryHackMe and exploring SOC operations.
+- 💻 **Web Development:** Improving full-stack development skills with React.js, Next.js, and Node.js.
+- 🧩 **Problem Solving:** Regularly practising competitive programming.
 
 <br>
 
