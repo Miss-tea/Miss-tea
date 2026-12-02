@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1016,100:4cc9c0&height=220&section=header&text=Lubaina%20Sakhawat&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20MERN%20Stack%20Developer%20%7C%20Cybersecurity%20%26%20ML%20Learner&descAlignY=58&descSize=18" width="100%" alt="Lubaina Sakhawat, Junior MERN Stack Developer"/>
+<img src="assets/banner.png" width="100%" alt="Lubaina Sakhawat, Junior MERN Stack Developer"/>
 
 **CSE student at MIST, Dhaka. I build full-stack web apps and I'm learning how to break and defend them.**
 
@@ -16,7 +16,6 @@
 
 ## About me
 
-- Third-year B.Sc. student in Computer Science & Engineering at MIST.
 - Looking for a **junior MERN stack developer** role or internship.
 - Interested in cybersecurity (SOC work), machine learning and robotics.
 - I like problems that take several moves to solve: competitive programming, chess and data structures.
@@ -81,9 +80,3 @@
 I'm open to junior MERN stack roles and internships. The quickest way to reach me is [email](mailto:lubainasakhawat@gmail.com) or [LinkedIn](https://www.linkedin.com/in/lubaina-sakhawat/).
 
 <br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4cc9c0,100:0b1016&height=100&section=footer" width="100%" alt=""/>
-
-</div>
