@@ -62,7 +62,7 @@
 | **DevStack Builder** | Browse tools by category and build a tech stack summary in real time. | React 19, Vite, Tailwind CSS, GitHub Actions | [Code](https://github.com/Miss-tea/Dev-Stack-Builder) |
 | **GuardianDrive** | Microcontroller-based driver safety system with drowsiness detection, driver alerts and automatic parking. | Embedded / Arduino | |
 | **Dungeon of DS** | Java game that makes learning data structures interactive. | Java | |
-| **Database Management System** | Database application built with SQL Developer and PHP. | SQL, PHP | |
+| **NIRMAN** | Database application built with SQL Developer and PHP. | SQL, PHP | |
 
 <br>
 
